@@ -1,0 +1,24 @@
+nohup: ignoring input
+[INFO] Scanning for projects...
+[ERROR] [ERROR] Some problems were encountered while processing the POMs:
+[ERROR] Malformed POM /workspaces/howtolearn/exhibition-site/backend/pom.xml: Unrecognised tag: 'file' (position: START_TAG seen ...ct>\n<file path="/exhibition-site/exhibition-site/backend/pom.xml">... @2:63)  @ /workspaces/howtolearn/exhibition-site/backend/pom.xml, line 2, column 63
+[ERROR] 'modelVersion' is missing. @ line 1, column 10
+[FATAL] 'groupId' is missing. @ line 1, column 10
+[FATAL] 'artifactId' is missing. @ line 1, column 10
+[FATAL] 'version' is missing. @ line 1, column 10
+ @ 
+[ERROR] The build could not read 1 project -> [Help 1]
+[ERROR]   
+[ERROR]   The project [unknown-group-id]:[unknown-artifact-id]:[unknown-version] (/workspaces/howtolearn/exhibition-site/backend/pom.xml) has 5 errors
+[ERROR]     Malformed POM /workspaces/howtolearn/exhibition-site/backend/pom.xml: Unrecognised tag: 'file' (position: START_TAG seen ...ct>\n<file path="/exhibition-site/exhibition-site/backend/pom.xml">... @2:63)  @ /workspaces/howtolearn/exhibition-site/backend/pom.xml, line 2, column 63 -> [Help 2]
+[ERROR]     'modelVersion' is missing. @ line 1, column 10
+[ERROR]     'groupId' is missing. @ line 1, column 10
+[ERROR]     'artifactId' is missing. @ line 1, column 10
+[ERROR]     'version' is missing. @ line 1, column 10
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/ProjectBuildingException
+[ERROR] [Help 2] http://cwiki.apache.org/confluence/display/MAVEN/ModelParseException

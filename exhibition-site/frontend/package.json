@@ -1,0 +1,29 @@
+{
+  "name": "exhibition-site",
+  "version": "1.0.0",
+  "description": "A website for exhibition scheduling and management.",
+  "main": "src/main.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "axios": "^0.21.1",
+    "vite": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "vite-plugin-react": "^1.0.0"
+  },
+  "keywords": [
+    "exhibition",
+    "react",
+    "vite"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
