@@ -8,7 +8,7 @@ import java.util.UUID;
 import org.springframework.stereotype.Service;
 
 import com.example.exhibition.model.Exhibition;
-import com.example.exhibition.repo.ExhibitionRepository;
+import com.example.exhibition.repository.ExhibitionRepository;
 
 @Service
 public class ExhibitionService {

@@ -1,4 +1,4 @@
-package com.example.exhibition.repo;
+package com.example.exhibition.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
