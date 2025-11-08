@@ -1,0 +1,17 @@
+# Build artifacts
+/exhibition-site/backend/target/
+
+# Frontend artifacts
+/exhibition-site/frontend/node_modules/
+
+# IDE
+.vscode/
+
+# Logs and PIDs
+/exhibition-site/backend.log
+/exhibition-site/backend.pid
+
+# Misc
+*.class
+*.jar
+*.war
